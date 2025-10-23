@@ -9,19 +9,19 @@ $(document).ready(function () {
     }
   });
 
-  // Clic simple : sélection
+  // Clic simple
   $(".galerie").on("click", "img", function () {
     $(this).toggleClass("selected");
   });
 
-  // Double-clic : supprimer avec effet
+  // Double-clic
   $(".galerie").on("dblclick", "img", function () {
     $(this).fadeOut(300, function () {
       $(this).remove();
     });
   });
 
-  // Hover : changer opacité
+  // Hover
   $(".galerie")
     .on("mouseenter", "img", function () {
       $(this).css("opacity", "0.7");
